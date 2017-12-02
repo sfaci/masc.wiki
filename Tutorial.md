@@ -2,7 +2,7 @@
 
 This document explains how to use _masc_ in different ways.
 masc is a command line program with different options:
-'''bash
+```bash
 usage: masc.py [-h] [--site-type {wordpress,drupal,joomla,magento}]
                [--scan PATH] [--name NAME] [--list-backups]
                [--add-file FILENAME] [--add-word STRING] [--clean-up]
@@ -18,4 +18,4 @@ optional arguments:
   --add-file FILENAME   Add a suspect file to the dictionary
   --add-word STRING     Add a suspect content to the dictionary
   --clean-up            Clean up the site to hide information to attackers
-'''
+```
