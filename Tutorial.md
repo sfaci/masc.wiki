@@ -30,7 +30,7 @@ optional arguments:
 
 ## CMS Support
 
-At this moment _masc_ offers support for generic websites for malware scanning. Also, it can perform several cleaning up operations for WordPress and an early support for Drupal.
+At this moment _masc_ offers support for generic websites for malware scanning and it can perform several cleaning up operations for WordPress and an early support for Drupal.
 
 ## How to scan any website
 
