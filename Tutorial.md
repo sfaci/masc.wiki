@@ -102,3 +102,9 @@ Listing local backups . . .
 	sabado.com : wordpress installation (02-12-2017 11:20)
 done.
 ```
+
+## How to restore my website
+
+_Coming soon . . ._
+
+## How to 
