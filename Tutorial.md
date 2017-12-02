@@ -36,7 +36,7 @@ At this moment _masc_ offers support for generic websites for malware scanning a
 
 ## How to scan any website
 
-If you want to scan your website (it doesn't matter wich type is) you have to pass which kind of website you have (with the --site-type option) and the path where it is installed (with the --scan option). If your website is not any of the specific CMS that _masc_ support, you can choose _custom_ site type.
+If you want to scan your website (it doesn't matter its type) you have to pass which kind of website you have (with the --site-type option) and the path where it is installed (with the --scan option). If your website is not any of the specific CMS that _masc_ support, you can choose _custom_ site type.
 
 For instance, you can perform a scan operation over a custom website: 
 
