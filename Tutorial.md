@@ -2,7 +2,7 @@
 
 This document explains how to use _masc_ in different ways.
 
-## What masc is?
+## What is masc?
 
 masc is a command line program to scan (and to clean up in some cases) malware and suspect content in websites. It also perform some cleaning up operations in specific websites like WordPress.
 
