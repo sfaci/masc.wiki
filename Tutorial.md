@@ -106,5 +106,3 @@ done.
 ## How to restore my website
 
 _Coming soon . . ._
-
-## How to 
