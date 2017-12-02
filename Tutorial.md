@@ -88,7 +88,7 @@ done.
 ```
 Now, you can check a log file in _logs_ directory in a file like this: _wordpress-mysite.com-{%date}.log. Also, because a clean up operation has been performed, _masc_ has created a backup for your site in _backups_ directory with the name _wordpress\_mysite.com_
 
-# How to list my backups
+## How to list the backups
 
 You can list all the backups providing the --list-backups option:
 
