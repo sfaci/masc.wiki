@@ -11,6 +11,8 @@ masc is a command line program to scan (and to clean up in some cases) malware a
 You can execute _masc_ specifying the -h option to get some help:
 ```bash
 santi@zenbook:$ ./masc.py -h
+
+masc 0.1 (http://github.com/sfaci/masc)
 usage: masc.py [-h] [--site-type {wordpress,drupal,joomla,magento}]
                [--scan PATH] [--name NAME] [--list-backups]
                [--add-file FILENAME] [--add-word STRING] [--clean-up]
