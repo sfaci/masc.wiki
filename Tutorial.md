@@ -100,4 +100,5 @@ Listing local backups . . .
 	ahoramismo : wordpress installation (02-12-2017 03:33)
 	sabado : wordpress installation (02-12-2017 11:17)
 	sabado.com : wordpress installation (02-12-2017 11:20)
+done.
 ```
