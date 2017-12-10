@@ -1,0 +1,1 @@
+# How to integrate masc with ClamAV
