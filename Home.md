@@ -6,6 +6,6 @@ _masc_ is a command line program to scan (and to clean up in some cases) malware
 
 # How to get started
 
-* If you need help about how to install _masc_, check the [Installation Guide](Installation)
+* If you need help about how to install _masc_, check the [Installation Guide](Installation Guide)
 * If you need help about how to use _masc_, check the [tutorial](Tutorial)
 
