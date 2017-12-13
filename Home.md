@@ -1,6 +1,7 @@
 # masc
 A malware (web) scanner
 
+If you need help about how to install _masc_, check the [Installation Guide](Installation)
 If you need help about how to use _masc_, check the [tutorial](Tutorial)
 
 ## What is masc?
