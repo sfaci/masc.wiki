@@ -70,7 +70,7 @@ done.
 Now, because it's a custom website, you have to delete manually these files.
 If you have an specific website and _masc_ support it for cleaning up operation, see next section. 
 
-## How to scan and clean up a site
+## How to scan and clean up a website
 
 In the case you want to scan and clean up a specific site (at this moment this operation is only available for WordPress), you must specifiy --name (and provide a name for your website) and --clean-up options
 
