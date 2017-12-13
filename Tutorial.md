@@ -12,29 +12,35 @@ You can execute _masc_ specifying the -h option to get some help:
 ```bash
 santi@zenbook:$ ./masc.py -h
 
-masc 0.1 (http://github.com/sfaci/masc)
-usage: masc.py [-h] [--site-type {wordpress,drupal,joomla,magento}]
-               [--scan PATH] [--name NAME] [--list-backups]
-               [--add-file FILENAME] [--add-word STRING] [--clean-up]
+masc 0.2.2 (http://github.com/sfaci/masc)
+usage: masc.py [-h] [--add-file FILENAME] [--add-word STRING] [--clean-cache]
+               [--clean-site] [--list-backups] [--make-backup] [--monitor]
+               [--name NAME] [--path PATH] [--rollback] [--scan]
+               [--site-type {wordpress,drupal,custom}]
 
 optional arguments:
   -h, --help            show this help message and exit
+  --add-file FILENAME   Add a suspect file to the dictionary
+  --add-word STRING     Add a suspect content to the dictionary
+  --clean-cache         Clean masc cache (cache and logs files, NO backups)
+  --clean-site          Clean up the site to hide information to attackers
+  --list-backups        List local backups
+  --make-backup         Create a local backup of the current installation
+  --monitor             Monitor site to detect changes
+  --name NAME           Name assigned to the scanned installation
+  --path PATH           Website installation path
+  --rollback            Restore a local backup
+  --scan                Scan website for malware
   --site-type {wordpress,drupal,custom}
                         which type of web you want to scan:: wordpress,
                         joomla, drupal or magento
-  --scan PATH           Scan an installation at the given PATH
-  --name NAME           Name assigned to the scanned installation
-  --list-backups        List local backups
-  --add-file FILENAME   Add a suspect file to the dictionary
-  --add-word STRING     Add a suspect content to the dictionary
-  --clean-up            Clean up the site to hide information to attackers
 ```
 
 ## CMS Support
 
 At this moment _masc_ offers support for generic websites for malware scanning and it can perform several cleaning up operations for WordPress and an early support for Drupal.
 
-## How to scan any website
+## How to scan a website
 
 If you want to scan your website (it doesn't matter its type) you have to pass which kind of website you have (with the --site-type option) and the path where it is installed (with the --scan option). If your website is not any of the specific CMS that _masc_ support, you can choose _custom_ site type.
 
@@ -88,6 +94,10 @@ done.
 ```
 Now, you can check a log file in _logs_ directory in a file like this: _wordpress-mysite.com-{%date}.log. Also, because a clean up operation has been performed, _masc_ has created a backup for your site in _backups_ directory with the name _wordpress\_mysite.com_
 
+## How to create a backup
+
+_Coming soon . . ._
+
 ## How to list the backups
 
 You can list all the backups providing the --list-backups option:
@@ -103,6 +113,10 @@ Listing local backups . . .
 done.
 ```
 
-## How to restore my website
+## How to restore a website
+
+_Coming soon . . ._
+
+## How to monitor a website
 
 _Coming soon . . ._
