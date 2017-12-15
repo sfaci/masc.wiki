@@ -121,7 +121,17 @@ done.
 
 ## How to restore a website
 
-_Coming soon . . ._
+If you want to restore a website, you have to include the _--rollback_ option with the path, type and name of the website you want to restore. The name of the website must be the same as you provide when the backup was create (directly o automatically when you clean your website).
+
+Notice that you can list all the backups with the _--list-backups-- options such as you can see in the previous section in this page.
+
+```
+santi@zenbook:~/Projects/masc$ ./masc.py --rollback --path /var/www/wordpress/ --site-type wordpress --name sabado.com
+
+masc 0.2.2 (http://github.com/sfaci/masc)
+Restoring backup . . .
+done.
+```
 
 ## How to monitor a website
 
