@@ -60,7 +60,7 @@ done.
 Loading web site . . . 
 done.
 Making a backup  . . .
-done
+done.
 Scanning your website (Using ClamAV engine) |
 Malware were found. Listing files . . .
 	/var/www/drupal/classic/cmdasp.asp: DodgyStrings
