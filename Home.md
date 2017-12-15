@@ -1,4 +1,4 @@
-# What is masc
+# What is masc?
 
 _masc_ is a malware (web) scanner developed during [Cybercamp](http://www.cybercamp.es) Hackathon 2017.
 
