@@ -33,7 +33,7 @@ optional arguments:
   --scan                Scan website for malware
   --site-type {wordpress,drupal,custom}
                         which type of web you want to scan:: wordpress,
-                        joomla, drupal or magento
+                        drupal or a custom website
 ```
 
 ## CMS Support
@@ -48,7 +48,6 @@ For instance, you can perform a scan operation over a custom website:
 
 ```bash
 santi@zenbook:$ ./masc.py --site-type custom --path /var/www/custom_site --scan
-
 
 masc 0.2.2 (http://github.com/sfaci/masc)
 Loading dictionaries and signatures. . . 
