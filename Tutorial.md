@@ -47,24 +47,30 @@ If you want to scan your website (it doesn't matter its type) you have to pass w
 For instance, you can perform a scan operation over a custom website: 
 
 ```bash
-santi@zenbook:$ ./masc.py --site-type custom --scan /var/www/custom_site
+santi@zenbook:$ ./masc.py --site-type custom --path /var/www/custom_site --scan
 
-masc 0.1 (http://github.com/sfaci/masc)
+
+masc 0.2.2 (http://github.com/sfaci/masc)
 Loading dictionaries and signatures. . . 
+Loading malware signature files |################################| 100%
 Loaded 528746 malware signatures
-Loaded 715 YARA rules
+Loading YARA rules . . . |################################| 100%
+Loaded 717 YARA rules
 done.
 Loading web site . . . 
 done.
-Searching for malware . . .
+Making a backup  . . .
+done
+Scanning your website (Using ClamAV engine) |
 Malware were found. Listing files . . .
-	/var/www/custom_site/classic/cmdasp.asp: DodgyStrings
-	/var/www/custom_site/classic/cmdasp.asp: aspfile1
-	/var/www/custom_site/classic/sosyete.php: DodgyStrings
-	/var/www/custom_site/classic/sosyete.php: WebShell  CrystalShell v 1 sosyete stres
-	/var/www/custom_site/classic/sosyete.php: WebShell  CrystalShell v 1 sosyete stres
-	/var/www/custom_site/classic/ajaxshell.php: DodgyStrings
-	/var/www/custom_site/classic/ajaxshell.php: Websites
+	/var/www/drupal/classic/cmdasp.asp: DodgyStrings
+	/var/www/drupal/classic/cmdasp.asp: aspfile1
+	/var/www/drupal/classic/cmdasp.asp: aspfile1
+	/var/www/drupal/classic/cmdasp.asp: webshell asp cmd
+	/var/www/drupal/classic/cmdasp.asp: webshell ASP cmd
+	/var/www/drupal/classic/cmdasp.asp: webshell asp cmdasp
+	/var/www/drupal/classic/cmdasp.asp: php backdoor php
+	/var/www/drupal/classic/cmdasp.asp: CmdAsp asp
 done.
 ```
 Now, because it's a custom website, you have to delete manually these files.
