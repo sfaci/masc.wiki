@@ -58,18 +58,15 @@ Loaded 717 YARA rules
 done.
 Loading web site . . . 
 done.
-Making a backup  . . .
+Making a backup . . .
 done.
+Searching for malware . . .
 Scanning your website (Using ClamAV engine) |
 Malware were found. Listing files . . .
-	/var/www/drupal/classic/cmdasp.asp: DodgyStrings
-	/var/www/drupal/classic/cmdasp.asp: aspfile1
-	/var/www/drupal/classic/cmdasp.asp: aspfile1
-	/var/www/drupal/classic/cmdasp.asp: webshell asp cmd
-	/var/www/drupal/classic/cmdasp.asp: webshell ASP cmd
-	/var/www/drupal/classic/cmdasp.asp: webshell asp cmdasp
-	/var/www/drupal/classic/cmdasp.asp: php backdoor php
-	/var/www/drupal/classic/cmdasp.asp: CmdAsp asp
+	/var/www/mysite.com/cmdasp.asp: DodgyStrings
+	/var/www/mysite.com/r57.php: Win.Trojan.R57-2
+	/var/www/mysite.com/classic/sosyete.php: WebShell  CrystalShell v 1 sosyete stres
+	/var/www/mysite.com/classic/ajaxshell.php: DodgyStrings
 done.
 ```
 Now, because it's a custom website, you have to delete manually these files.
