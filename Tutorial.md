@@ -74,7 +74,7 @@ If you have an specific website and _masc_ support it for cleaning up operation,
 
 ## How to scan and clean up a website
 
-In the case you want to scan and clean up a specific site (at this moment this operation is only available for WordPress), you must specifiy --name (and provide a name for your website) and --clean-up options
+In the case you want to scan and clean up a specific site (at this moment this operation is only available for WordPress), you must specifiy --name (and provide a name for your website) and --clean-site options
 
 ```bash
 santi@zenbook:$ ./masc.py --scan --clean-site --path /var/www/wordpress/ --site-type wordpress --name mysite.com
@@ -88,8 +88,8 @@ Loaded 717 YARA rules
 done.
 Loading web site . . . 
 done.
-Making a backup  . . .
-done
+Making a backup . . .
+done.
 Let's search for malware and suspect files. Then, let's compare results with a clean installation
 No clean installation for wordpress 4.9.1
 Downloading a new one (it will be stored for later uses) |################################| 100%
@@ -111,7 +111,15 @@ Now, you can check a log file in _logs_ directory in a file like this: _wordpres
 
 ## How to create a backup
 
-_Coming soon . . ._
+In the case you clean up your site, _masc_ always create automatically a backup. Moreover, you can create manually a backup including the _--make-backup_ option. You must provide too the path, type and name of your website.
+
+```
+santi@zenbook:$ ./masc.py --make-backup --path /var/www/drupal --site-type drupal --name mysite.com
+
+masc 0.2.2 (http://github.com/sfaci/masc)
+Making backup . . .
+done.
+```
 
 ## How to list the backups
 
