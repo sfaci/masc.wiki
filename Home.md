@@ -1,7 +1,5 @@
 # What is masc?
 
-![Masc Icon](https://www.arkabytes.com/img/malware_scanner.jpg)
-
 <img align="left" src="https://www.arkabytes.com/img/malware_scanner.jpg">
 
 _masc_ is a malware (web) scanner developed during [Cybercamp](http://www.cybercamp.es) Hackathon 2017.
