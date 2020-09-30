@@ -18,4 +18,4 @@
 
 **For developers**
 
-* [How to contribute to this project](https://github.com/sfaci/masc/wiki/How-to-contribute)
+* [How to contribute](https://github.com/sfaci/masc/wiki/How-to-contribute)
