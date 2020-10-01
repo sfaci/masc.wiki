@@ -8,18 +8,18 @@ If you are a developer and you want to contribute to this project:
 * **docs**: Some documentation about the project
 * **icons**: Project icons for GitHub
 * **samples**: Samples of hacked websites to test masc
-* signatures: checksums and Yara rules to use with masc. If you have a new one, you can copy it here. Masc loads the entire folder every time it scans a website
-* CMS.py:
-* Constants.py
-* Custom.py
-* Dictionary.py
-* Drupal.py
-* Joomla.py
-* masc.py
-* MascEntry.py
-* MascUtils.py
-* PrintUtils.py
-* setup.py
-* virustotal_test.py
-* Wordpress.py
+* **signatures**: checksums and Yara rules to use with masc. If you have a new one, you can copy it here. Masc loads the entire folder every time it scans a website
+* **CMS.py**: Abstract class to define and implement common behaviour for every website
+* **Constants.py**: Some constants
+* **Custom.py**: Specific class to implement custom website behaviour
+* **Dictionary.py**: Some methods to manage custom dictionaries
+* **Drupal.py**: Specific class to implement Drupal website behaviour
+* **Joomla.py**: Specific class to implement Joomla website behaviour (currently it's ready but empty)
+* **masc.py**: the main script
+* **MascEntry.py**: A class where a filesystem entry is defined
+* **MascUtils.py**: Some static methods to perform some tasks
+* **PrintUtils.py**: Some methods to print messages with different colors and manners
+* **setup.py**: Setup file to package masc (pypi)
+* **virustotal_test.py**: A script to test how integrate masc with virustotal. It works but this feature is not included yet
+* **Wordpress.py**: Specific class to implement WordPress website behaviour
 
