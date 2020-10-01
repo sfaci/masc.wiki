@@ -15,6 +15,7 @@ If you are a developer and you want to contribute to this project:
 * **Dictionary.py**: Some methods to manage custom dictionaries
 * **Drupal.py**: Specific class to implement Drupal website behaviour
 * **Joomla.py**: Specific class to implement Joomla website behaviour (currently it's ready but empty)
+* **masc.conf**: Configuration file
 * **masc.py**: the main script
 * **MascEntry.py**: A class where a filesystem entry is defined
 * **MascUtils.py**: Some static methods to perform some tasks
@@ -22,4 +23,10 @@ If you are a developer and you want to contribute to this project:
 * **setup.py**: Setup file to package masc (pypi)
 * **virustotal_test.py**: A script to test how integrate masc with virustotal. It works but this feature is not included yet
 * **Wordpress.py**: Specific class to implement WordPress website behaviour
+
+In addition, in some cases when you run masc, some folders and files may be created:
+
+* **backups**: Directory where backups are stored
+* **cache**: Directory when CMS clean installations are stored 
+* **logs**: Directory when application logs are stored
 
