@@ -1,6 +1,6 @@
 # How to contribute to this project
 
-If you are a developer and you want to contribute to this project:
+This is a open source project so, if you want, you can contribute to this project.
 
 ## Structure of the project
 
