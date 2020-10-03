@@ -1,8 +1,27 @@
-# How to contribute to this project
+# How to contribute to masc
 
-This is a open source project so, if you want, you can contribute to this project.
+## Getting started
 
-## Structure of the project
+If you want to contribute to this project, first take a look to the opened [issues](https://github.com/sfaci/masc/issues).
+There are some bugs already knowns and also some interesting features to include to this project.
+
+In addition, of course, you can make your own proposal as a new issue to work on it. 
+
+## Requirements for coding
+
+You have to take a look to the [Requirements](https://github.com/sfaci/masc#requirements) to find all you need to 
+run this project. If you want to contribute on it, you only need a Python IDE (I use [PyCharm CE](https://www.jetbrains.com/pycharm/)).
+
+## Samples (hacked websites)
+
+There are two samples of hacked websites in the **samples** folder:
+
+ * **drupal**: clean Drupal installation with some malware scripts. You can use it to make 
+ your test during development
+ * **wordpress**: clean WodPress installation with some malware to test. There is also some security holes such as
+ emtpy directories and some permissions wrong to test the extra features implemented to this kind of CMS
+
+## Code structure
 
 * **dicts**: Folder where custom dictionaries are saved
 * **docs**: Some documentation about the project
@@ -16,7 +35,7 @@ This is a open source project so, if you want, you can contribute to this projec
 * **Drupal.py**: Specific class to implement Drupal website behaviour
 * **Joomla.py**: Specific class to implement Joomla website behaviour (currently it's ready but empty)
 * **masc.conf**: Configuration file
-* **masc.py**: the main script
+* **masc.py**: the main executable script
 * **MascEntry.py**: A class where a filesystem entry is defined
 * **MascUtils.py**: Some static methods to perform some tasks
 * **PrintUtils.py**: Some methods to print messages with different colors and manners
@@ -29,4 +48,3 @@ In addition, in some cases when you run masc, some folders and files may be crea
 * **backups**: Directory where backups are stored
 * **cache**: Directory when CMS clean installations are stored 
 * **logs**: Directory when application logs are stored
-
